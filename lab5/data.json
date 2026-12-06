@@ -1,0 +1,17 @@
+{
+    "/prices": {
+        "get": {
+            "data": [
+                { "name": "s0l'", "code": "001", "price": 999 },
+                { "name": "MYk@", "code": "002", "price": 5000 },
+                { "name": "f3n", "code": "003", "price": 777 },
+                { "name": "kR0K0D1L", "code": "004", "price": 999999 }
+            ]
+        }
+    },
+    "/login": {
+        "post": {
+            "data": { "success": true, "message": "Demo POST received" }
+        }
+    }
+}
